@@ -1,4 +1,4 @@
-# Sudoku Verify Artifact
+# Sudoku Verify
 
 This artifact releases the code needed to inspect and reproduce the paper's evaluation design:
 
