@@ -1,0 +1,29 @@
+[project]
+name = "sudoku-verify-artifact"
+version = "0.1.0"
+description = "Artifact release for a stepwise-verifiable Sudoku reasoning benchmark."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sudoku-verify = "cli:main"
+sudoku-balanced-probe = "balanced_probe:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = [
+  "balanced_probe",
+  "benchmark",
+  "cli",
+  "experiment",
+  "models",
+  "openai_client",
+  "relabel",
+  "sudoku",
+  "verify",
+]
